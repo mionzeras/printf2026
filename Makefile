@@ -2,9 +2,9 @@ NAME = libftprintf.a
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 
-GREEN = \033[1;32m #green color
-BLUE = \033[1;34m #blue color
-RESET = \033[0m #reset to default color
+GREEN = \033[1;32m
+BLUE = \033[1;34m
+RESET = \033[0m
 
 SRC = ft_printf.c ft_put_utils.c ft_put_utils2.c
 

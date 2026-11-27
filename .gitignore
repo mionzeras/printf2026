@@ -1,3 +1,4 @@
 *:Zone.Identifier
 *.o
 a.out
+libftprintf.a

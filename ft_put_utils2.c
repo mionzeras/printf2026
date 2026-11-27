@@ -6,7 +6,7 @@
 /*   By: gcampos <gcampos@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/27 15:45:54 by gcampos           #+#    #+#             */
-/*   Updated: 2026/11/27 17:53:27 by gcampos          ###   ########.fr       */
+/*   Updated: 2026/11/27 18:07:26 by gcampos          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ int	ft_pfputbase(unsigned long n, char *base)
 	return (i);
 }
 
-int	ft_putptr(unsigned long ptr)
+int	ft_pfputptr(unsigned long ptr)
 {
 	int	i;
 

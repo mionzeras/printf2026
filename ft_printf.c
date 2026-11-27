@@ -6,12 +6,11 @@
 /*   By: gcampos <gcampos@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 15:15:08 by gcampos           #+#    #+#             */
-/*   Updated: 2026/11/27 17:51:50 by gcampos          ###   ########.fr       */
+/*   Updated: 2026/11/27 18:09:56 by gcampos          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
-#include <stdio.h>
 
 int	ft_print_args(va_list *args, const char type)
 {
@@ -23,7 +22,7 @@ int	ft_print_args(va_list *args, const char type)
 	else if (type == 's')
 		len += ft_pfputstr(va_arg(*args, char *));
 	else if (type == 'p')
-		len += ft_putptr(va_arg(*args, unsigned long));
+		len += ft_pfputptr((unsigned long)(va_arg(*args, void *)));
 	else if (type == 'd' || type == 'i')
 		len += ft_pfputnbr(va_arg(*args, int));
 	else if (type == 'u')
@@ -64,13 +63,4 @@ int	ft_printf(const char *str, ...)
 	}
 	va_end(args);
 	return (len);
-}
-
-int	main()
-{
-	int x;
-	printf("%p\n", &x);
-	ft_printf("%p\n", &x);
-	printf("%p\n", NULL);
-	ft_printf("%p\n", NULL);
 }
